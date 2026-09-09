@@ -5,54 +5,105 @@
         <locale name="package.title">
             <de><![CDATA[QUIQQER HTML Snippets]]></de>
             <en><![CDATA[QUIQQER HTML Snippets]]></en>
+            <es><![CDATA[QUIQQER HTML Snippets]]></es>
+            <pt><![CDATA[QUIQQER HTML Snippets]]></pt>
+            <fr><![CDATA[QUIQQER HTML Snippets]]></fr>
+            <it><![CDATA[QUIQQER HTML Snippets]]></it>
+            <pl><![CDATA[QUIQQER HTML Snippets]]></pl>
         </locale>
         <locale name="package.description">
-            <de><![CDATA[
-            Das HTML Snippets Modul in QUIQQER ermöglicht es dir, schnell und effizient HTML Snippets
-            (kleine HTML Code Snippets) an bestimmten Stellen deiner Website einzufügen.
-            Dieses Modul ist besonders nützlich, wenn du Code von Drittanbietern integrieren möchtest.
-            ]]></de>
+            <de><![CDATA[Das HTML-Snippets-Modul in QUIQQER ermöglicht es dir, schnell und effizient kleine HTML-Codeabschnitte an bestimmten Stellen deiner Website einzufügen. Dieses Modul ist besonders nützlich, wenn du Code von Drittanbietern integrieren möchtest.]]></de>
             <en><![CDATA[
             The HTML Snippets module in QUIQQER allows you to quickly and efficiently insert HTML snippets
             (small HTML code snippets) in specific places on your website.
             This module is particularly useful if you want to integrate third-party code.
             ]]></en>
+            <es><![CDATA[El módulo HTML Snippets de QUIQQER permite insertar pequeños fragmentos de código HTML en puntos concretos de tu sitio web de forma rápida y sencilla. Resulta especialmente útil para integrar código de terceros.]]></es>
+            <pt><![CDATA[O módulo HTML Snippets do QUIQQER permite inserir pequenos fragmentos de código HTML em locais específicos do seu site de forma rápida e simples. É especialmente útil para integrar código de terceiros.]]></pt>
+            <fr><![CDATA[Le module HTML Snippets de QUIQQER permet d’insérer rapidement et facilement de petits fragments de code HTML à des endroits précis de votre site web. Il est particulièrement utile pour intégrer du code tiers.]]></fr>
+            <it><![CDATA[Il modulo HTML Snippets di QUIQQER ti permette di inserire piccoli frammenti di codice HTML in punti specifici del tuo sito web in modo rapido e semplice. È particolarmente utile per integrare codice di terze parti.]]></it>
+            <pl><![CDATA[Moduł HTML Snippets w QUIQQER umożliwia szybkie i łatwe wstawianie krótkich fragmentów kodu HTML w wybranych miejscach witryny. Jest szczególnie przydatny do integracji kodu innych dostawców.]]></pl>
         </locale>
         <locale name="panel.category.title">
             <de><![CDATA[HTML Snippets]]></de>
             <en><![CDATA[HTML Snippets]]></en>
+            <es><![CDATA[Fragmentos HTML]]></es>
+            <pt><![CDATA[Fragmentos HTML]]></pt>
+            <fr><![CDATA[Fragments HTML]]></fr>
+            <it><![CDATA[Snippet HTML]]></it>
+            <pl><![CDATA[Fragmenty HTML]]></pl>
         </locale>
         <locale name="grid.name">
-            <de><![CDATA[Snippet Name]]></de>
+            <de><![CDATA[Snippet-Name]]></de>
             <en><![CDATA[Snippet name]]></en>
+            <es><![CDATA[Nombre del fragmento]]></es>
+            <pt><![CDATA[Nome do fragmento]]></pt>
+            <fr><![CDATA[Nom du fragment]]></fr>
+            <it><![CDATA[Nome dello snippet]]></it>
+            <pl><![CDATA[Nazwa fragmentu]]></pl>
         </locale>
         <locale name="grid.event">
             <de><![CDATA[Event]]></de>
             <en><![CDATA[Event]]></en>
+            <es><![CDATA[Evento]]></es>
+            <pt><![CDATA[Evento]]></pt>
+            <fr><![CDATA[Événement]]></fr>
+            <it><![CDATA[Evento]]></it>
+            <pl><![CDATA[Zdarzenie]]></pl>
         </locale>
         <locale name="grid.gdpr">
-            <de><![CDATA[GDPR Kategorie]]></de>
+            <de><![CDATA[DSGVO-Kategorie]]></de>
             <en><![CDATA[GDPR Category]]></en>
+            <es><![CDATA[Categoría del RGPD]]></es>
+            <pt><![CDATA[Categoria do RGPD]]></pt>
+            <fr><![CDATA[Catégorie RGPD]]></fr>
+            <it><![CDATA[Categoria GDPR]]></it>
+            <pl><![CDATA[Kategoria RODO]]></pl>
         </locale>
         <locale name="grid.status">
             <de><![CDATA[Status]]></de>
             <en><![CDATA[Status]]></en>
+            <es><![CDATA[Estado]]></es>
+            <pt><![CDATA[Estado]]></pt>
+            <fr><![CDATA[Statut]]></fr>
+            <it><![CDATA[Stato]]></it>
+            <pl><![CDATA[Status]]></pl>
         </locale>
         <locale name="permission.quiqqer.html-snippets._header">
             <de><![CDATA[HTML Snippets]]></de>
             <en><![CDATA[HTML Snippets]]></en>
+            <es><![CDATA[Fragmentos HTML]]></es>
+            <pt><![CDATA[Fragmentos HTML]]></pt>
+            <fr><![CDATA[Fragments HTML]]></fr>
+            <it><![CDATA[Snippet HTML]]></it>
+            <pl><![CDATA[Fragmenty HTML]]></pl>
         </locale>
         <locale name="permission.quiqqer.html-snippets.create">
-            <de><![CDATA[Darf HTML Snippets erstellen]]></de>
+            <de><![CDATA[Darf HTML-Snippets erstellen]]></de>
             <en><![CDATA[May create HTML snippets]]></en>
+            <es><![CDATA[Puede crear fragmentos HTML]]></es>
+            <pt><![CDATA[Pode criar fragmentos HTML]]></pt>
+            <fr><![CDATA[Peut créer des fragments HTML]]></fr>
+            <it><![CDATA[Può creare snippet HTML]]></it>
+            <pl><![CDATA[Może tworzyć fragmenty HTML]]></pl>
         </locale>
         <locale name="permission.quiqqer.html-snippets.delete">
-            <de><![CDATA[Darf HTML Snippets loeschen]]></de>
+            <de><![CDATA[Darf HTML-Snippets löschen]]></de>
             <en><![CDATA[May delete HTML snippets]]></en>
+            <es><![CDATA[Puede eliminar fragmentos HTML]]></es>
+            <pt><![CDATA[Pode eliminar fragmentos HTML]]></pt>
+            <fr><![CDATA[Peut supprimer des fragments HTML]]></fr>
+            <it><![CDATA[Può eliminare snippet HTML]]></it>
+            <pl><![CDATA[Może usuwać fragmenty HTML]]></pl>
         </locale>
         <locale name="permission.quiqqer.html-snippets.update">
-            <de><![CDATA[Darf HTML Snippets bearbeiten]]></de>
+            <de><![CDATA[Darf HTML-Snippets bearbeiten]]></de>
             <en><![CDATA[May edit HTML snippets]]></en>
+            <es><![CDATA[Puede editar fragmentos HTML]]></es>
+            <pt><![CDATA[Pode editar fragmentos HTML]]></pt>
+            <fr><![CDATA[Peut modifier des fragments HTML]]></fr>
+            <it><![CDATA[Può modificare snippet HTML]]></it>
+            <pl><![CDATA[Może edytować fragmenty HTML]]></pl>
         </locale>
     </groups>
 
@@ -60,79 +111,162 @@
         <locale name="window.add.title">
             <de><![CDATA[Snippet anlegen]]></de>
             <en><![CDATA[Add snippet]]></en>
+            <es><![CDATA[Añadir fragmento]]></es>
+            <pt><![CDATA[Adicionar fragmento]]></pt>
+            <fr><![CDATA[Ajouter un fragment]]></fr>
+            <it><![CDATA[Aggiungi snippet]]></it>
+            <pl><![CDATA[Dodaj fragment]]></pl>
         </locale>
         <locale name="window.edit.title">
             <de><![CDATA[Snippet editieren]]></de>
             <en><![CDATA[Edit snippet]]></en>
+            <es><![CDATA[Editar fragmento]]></es>
+            <pt><![CDATA[Editar fragmento]]></pt>
+            <fr><![CDATA[Modifier le fragment]]></fr>
+            <it><![CDATA[Modifica snippet]]></it>
+            <pl><![CDATA[Edytuj fragment]]></pl>
         </locale>
         <locale name="window.name">
-            <de><![CDATA[Snippet Name]]></de>
+            <de><![CDATA[Snippet-Name]]></de>
             <en><![CDATA[Snippet name]]></en>
+            <es><![CDATA[Nombre del fragmento]]></es>
+            <pt><![CDATA[Nome do fragmento]]></pt>
+            <fr><![CDATA[Nom du fragment]]></fr>
+            <it><![CDATA[Nome dello snippet]]></it>
+            <pl><![CDATA[Nazwa fragmentu]]></pl>
         </locale>
         <locale name="window.event">
             <de><![CDATA[Event]]></de>
             <en><![CDATA[Event]]></en>
+            <es><![CDATA[Evento]]></es>
+            <pt><![CDATA[Evento]]></pt>
+            <fr><![CDATA[Événement]]></fr>
+            <it><![CDATA[Evento]]></it>
+            <pl><![CDATA[Zdarzenie]]></pl>
         </locale>
         <locale name="window.snippet">
             <de><![CDATA[Snippet]]></de>
             <en><![CDATA[Snippet]]></en>
+            <es><![CDATA[Fragmento]]></es>
+            <pt><![CDATA[Fragmento]]></pt>
+            <fr><![CDATA[Fragment]]></fr>
+            <it><![CDATA[Snippet]]></it>
+            <pl><![CDATA[Fragment]]></pl>
         </locale>
         <locale name="window.gdpr">
-            <de><![CDATA[GDPR Kategorie]]></de>
+            <de><![CDATA[DSGVO-Kategorie]]></de>
             <en><![CDATA[GDPR Category]]></en>
+            <es><![CDATA[Categoría del RGPD]]></es>
+            <pt><![CDATA[Categoria do RGPD]]></pt>
+            <fr><![CDATA[Catégorie RGPD]]></fr>
+            <it><![CDATA[Categoria GDPR]]></it>
+            <pl><![CDATA[Kategoria RODO]]></pl>
         </locale>
 
         <locale name="html.snippet.title">
             <de><![CDATA[HTML-Snippet]]></de>
-            <en><![CDATA[HTML-Snippet]]></en>
+            <en><![CDATA[HTML snippet]]></en>
+            <es><![CDATA[Fragmento HTML]]></es>
+            <pt><![CDATA[Fragmento HTML]]></pt>
+            <fr><![CDATA[Fragment HTML]]></fr>
+            <it><![CDATA[Snippet HTML]]></it>
+            <pl><![CDATA[Fragment HTML]]></pl>
         </locale>
         <locale name="html.snippet.gdpr.title">
-            <de><![CDATA[GDPR Kategorie]]></de>
+            <de><![CDATA[DSGVO-Kategorie]]></de>
             <en><![CDATA[GDPR category]]></en>
+            <es><![CDATA[Categoría del RGPD]]></es>
+            <pt><![CDATA[Categoria do RGPD]]></pt>
+            <fr><![CDATA[Catégorie RGPD]]></fr>
+            <it><![CDATA[Categoria GDPR]]></it>
+            <pl><![CDATA[Kategoria RODO]]></pl>
         </locale>
         <locale name="html.snippet.active">
             <de><![CDATA[HTML-Snippet ist aktiviert]]></de>
             <en><![CDATA[HTML snippet is activated]]></en>
+            <es><![CDATA[El fragmento HTML está activado]]></es>
+            <pt><![CDATA[O fragmento HTML está ativado]]></pt>
+            <fr><![CDATA[Le fragment HTML est activé]]></fr>
+            <it><![CDATA[Lo snippet HTML è attivo]]></it>
+            <pl><![CDATA[Fragment HTML jest włączony]]></pl>
         </locale>
         <locale name="html.snippet.deactive">
             <de><![CDATA[HTML-Snippet ist deaktiviert]]></de>
             <en><![CDATA[HTML snippet is deactivated]]></en>
+            <es><![CDATA[El fragmento HTML está desactivado]]></es>
+            <pt><![CDATA[O fragmento HTML está desativado]]></pt>
+            <fr><![CDATA[Le fragment HTML est désactivé]]></fr>
+            <it><![CDATA[Lo snippet HTML è disattivato]]></it>
+            <pl><![CDATA[Fragment HTML jest wyłączony]]></pl>
         </locale>
 
 
         <locale name="html.snippet.select.template.event.headerBegin">
             <de><![CDATA[<b>Header ganz oben</b> (onQuiqqer::template::header::begin)]]></de>
-            <en><![CDATA[<b>Header ganz oben</b> (onQuiqqer::template::header::begin)]]></en>
+            <en><![CDATA[<b>Start of header</b> (onQuiqqer::template::header::begin)]]></en>
+            <es><![CDATA[<b>Inicio del encabezado</b> (onQuiqqer::template::header::begin)]]></es>
+            <pt><![CDATA[<b>Início do cabeçalho</b> (onQuiqqer::template::header::begin)]]></pt>
+            <fr><![CDATA[<b>Début de l’en-tête</b> (onQuiqqer::template::header::begin)]]></fr>
+            <it><![CDATA[<b>Inizio dell’intestazione</b> (onQuiqqer::template::header::begin)]]></it>
+            <pl><![CDATA[<b>Początek nagłówka</b> (onQuiqqer::template::header::begin)]]></pl>
         </locale>
         <locale name="html.snippet.select.template.event.headerEnd">
             <de><![CDATA[<b>Header ganz unten</b> (onQuiqqer::template::header::end)]]></de>
-            <en><![CDATA[<b>Header ganz unten</b> (onQuiqqer::template::header::end)]]></en>
+            <en><![CDATA[<b>End of header</b> (onQuiqqer::template::header::end)]]></en>
+            <es><![CDATA[<b>Final del encabezado</b> (onQuiqqer::template::header::end)]]></es>
+            <pt><![CDATA[<b>Fim do cabeçalho</b> (onQuiqqer::template::header::end)]]></pt>
+            <fr><![CDATA[<b>Fin de l’en-tête</b> (onQuiqqer::template::header::end)]]></fr>
+            <it><![CDATA[<b>Fine dell’intestazione</b> (onQuiqqer::template::header::end)]]></it>
+            <pl><![CDATA[<b>Koniec nagłówka</b> (onQuiqqer::template::header::end)]]></pl>
         </locale>
         <locale name="html.snippet.select.template.event.bodyBegin">
             <de><![CDATA[<b>Body ganz oben</b> (onQuiqqer::template::body::begin)]]></de>
-            <en><![CDATA[<b>Body ganz oben</b> (onQuiqqer::template::body::begin)]]></en>
+            <en><![CDATA[<b>Start of body</b> (onQuiqqer::template::body::begin)]]></en>
+            <es><![CDATA[<b>Inicio del cuerpo</b> (onQuiqqer::template::body::begin)]]></es>
+            <pt><![CDATA[<b>Início do corpo</b> (onQuiqqer::template::body::begin)]]></pt>
+            <fr><![CDATA[<b>Début du corps</b> (onQuiqqer::template::body::begin)]]></fr>
+            <it><![CDATA[<b>Inizio del corpo</b> (onQuiqqer::template::body::begin)]]></it>
+            <pl><![CDATA[<b>Początek treści</b> (onQuiqqer::template::body::begin)]]></pl>
         </locale>
         <locale name="html.snippet.select.template.event.bodyEnd">
             <de><![CDATA[<b>Body ganz unten</b> (onQuiqqer::template::body::end)]]></de>
-            <en><![CDATA[<b>Body ganz unten</b> (onQuiqqer::template::body::end)]]></en>
+            <en><![CDATA[<b>End of body</b> (onQuiqqer::template::body::end)]]></en>
+            <es><![CDATA[<b>Final del cuerpo</b> (onQuiqqer::template::body::end)]]></es>
+            <pt><![CDATA[<b>Fim do corpo</b> (onQuiqqer::template::body::end)]]></pt>
+            <fr><![CDATA[<b>Fin du corps</b> (onQuiqqer::template::body::end)]]></fr>
+            <it><![CDATA[<b>Fine del corpo</b> (onQuiqqer::template::body::end)]]></it>
+            <pl><![CDATA[<b>Koniec treści</b> (onQuiqqer::template::body::end)]]></pl>
         </locale>
 
 
         <locale name="window.remove.title">
             <de><![CDATA[Snippet löschen]]></de>
             <en><![CDATA[Delete snippet]]></en>
+            <es><![CDATA[Eliminar fragmento]]></es>
+            <pt><![CDATA[Eliminar fragmento]]></pt>
+            <fr><![CDATA[Supprimer le fragment]]></fr>
+            <it><![CDATA[Elimina snippet]]></it>
+            <pl><![CDATA[Usuń fragment]]></pl>
         </locale>
         <locale name="window.remove.text">
             <de><![CDATA[Willst du die Snippets wirklich löschen?]]></de>
             <en><![CDATA[Do you really want to delete the snippets?]]></en>
+            <es><![CDATA[¿Seguro que quieres eliminar los fragmentos?]]></es>
+            <pt><![CDATA[Tem a certeza de que pretende eliminar os fragmentos?]]></pt>
+            <fr><![CDATA[Voulez-vous vraiment supprimer ces fragments ?]]></fr>
+            <it><![CDATA[Vuoi davvero eliminare gli snippet?]]></it>
+            <pl><![CDATA[Czy na pewno chcesz usunąć te fragmenty?]]></pl>
         </locale>
         <locale name="window.remove.information">
             <de><![CDATA[
             Die folgenden Snippets werden dauerhaft gelöscht: [snippetList]
             ]]></de>
-            <en><![CDATA[
-            The following snippets are permanently deleted: [snippetList]
-            ]]></en>
+            <en><![CDATA[The following snippets will be permanently deleted: [snippetList]]]></en>
+            <es><![CDATA[Los siguientes fragmentos se eliminarán de forma permanente: [snippetList]]]></es>
+            <pt><![CDATA[Os seguintes fragmentos serão eliminados permanentemente: [snippetList]]]></pt>
+            <fr><![CDATA[Les fragments suivants seront supprimés définitivement : [snippetList]]]></fr>
+            <it><![CDATA[I seguenti snippet verranno eliminati definitivamente: [snippetList]]]></it>
+            <pl><![CDATA[Następujące fragmenty zostaną trwale usunięte: [snippetList]]]></pl>
         </locale>
     </groups>
 
