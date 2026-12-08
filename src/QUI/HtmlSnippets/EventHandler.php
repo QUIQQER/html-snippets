@@ -2,6 +2,7 @@
 
 namespace QUI\HtmlSnippets;
 
+use Doctrine\DBAL\Exception\TableNotFoundException;
 use QUI;
 use QUI\Smarty\Collector;
 
@@ -18,11 +19,18 @@ class EventHandler
             return;
         }
 
-        $snippets = QUI::getQueryBuilder()
-            ->select('*')
-            ->from(QUI\Utils\Doctrine::quoteIdentifier(Snippets::table()))
-            ->executeQuery()
-            ->fetchAllAssociative();
+        try {
+            $snippets = QUI::getQueryBuilder()
+                ->select('*')
+                ->from(QUI\Utils\Doctrine::quoteIdentifier(Snippets::table()))
+                ->executeQuery()
+                ->fetchAllAssociative();
+        } catch (TableNotFoundException) {
+            // The package files are present, but the package setup has not created the table yet.
+            // QUIQQER must still start, otherwise the setup could never create it. The cache stays
+            // empty on purpose, so the snippets are loaded as soon as the table exists.
+            return;
+        }
 
         self::$events = [];
 
