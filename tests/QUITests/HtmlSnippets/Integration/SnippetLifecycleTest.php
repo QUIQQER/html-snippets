@@ -240,6 +240,30 @@ class SnippetLifecycleTest extends TestCase
         }
     }
 
+    public function testEventHandlerToleratesMissingTable(): void
+    {
+        $table = Snippets::table();
+        $backupTable = $table . '_phpunit_' . bin2hex(random_bytes(4));
+        $SchemaManager = QUI::getSchemaManager();
+        $EventsProperty = new ReflectionProperty(EventHandler::class, 'events');
+
+        self::resetEventCache();
+        $SchemaManager->renameTable($table, $backupTable);
+
+        try {
+            EventHandler::onQuiqqerInit();
+
+            self::assertNull($EventsProperty->getValue());
+        } finally {
+            $SchemaManager->renameTable($backupTable, $table);
+        }
+
+        // Once the table exists, the same process must be able to load the snippets.
+        EventHandler::onQuiqqerInit();
+
+        self::assertIsArray($EventsProperty->getValue());
+    }
+
     /**
      * @param array<string, int|string|null> $data
      */
